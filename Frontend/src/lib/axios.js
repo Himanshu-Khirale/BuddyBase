@@ -2,6 +2,7 @@ import axios from "axios";
 
 export const axiosInstance = axios.create({
   // baseURL: import.meta.env.MODE === "development" ? "http://localhost:5001/api" : "/api",
-  baseURL:"http://localhost:5001/api",
+  // baseURL:"http://localhost:5001/api",
+  baseURL: "https://buddybase.onrender.com",
   withCredentials: true,
 });
