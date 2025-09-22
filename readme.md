@@ -28,6 +28,30 @@ BuddyBase is a secure real-time chat application with end-to-end message encrypt
 - Socket.IO Client
 - Zustand for state management
 
+## Screenshots
+
+### Authentication Flow
+![Signup Page](screenshots/signup.png)
+*User registration with secure form validation*
+
+![Login Page](screenshots/login.png)
+*Clean and simple login interface*
+
+### Real-Time Chat Interface
+![Chat Interface](screenshots/chatInterface1.png)
+*Main chat window with conversation history*
+
+![Live Messaging](screenshots/chatInterface2.png)
+*Real-time message exchange demonstration*
+
+### User Settings & Profile
+![Settings Page](screenshots/settings.png)
+*Customizable user settings and preferences*
+
+![Profile Management](screenshots/profile.png)
+*Profile customization with avatar upload*
+
+
 ## Project Structure
 ```
 BuddyBase/
