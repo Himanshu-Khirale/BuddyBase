@@ -2,7 +2,10 @@
 
 BuddyBase is a secure real-time chat application with end-to-end message encryption.
 
-## Key Features
+🚀 Live Demo
+Chat with BuddyBase Now!
+
+✨ Key Features
 
 - **Secure Authentication:** User registration and login with JWT
 - **Real-Time Messaging:** Powered by Socket.IO
@@ -10,7 +13,7 @@ BuddyBase is a secure real-time chat application with end-to-end message encrypt
 - **Profile Management:** Custom avatars via Cloudinary
 - **Responsive Design:** Works on desktop and mobile
 
-## Tech Stack
+💻 Tech Stack
 
 ### Backend
 - Node.js & Express
@@ -28,31 +31,31 @@ BuddyBase is a secure real-time chat application with end-to-end message encrypt
 - Socket.IO Client
 - Zustand for state management
 
-## Screenshots
+📸 Screenshots
 
 ### Authentication Flow
-![Signup Page](screenshots/signup.png)
+<img width="1919" height="1033" alt="image" src="https://github.com/user-attachments/assets/f9e35532-e9b3-4c42-a3e9-f0ed5963445c" />
 *User registration with secure form validation*
 
-![Login Page](screenshots/login.png)
+<img width="1917" height="1035" alt="image" src="https://github.com/user-attachments/assets/ca839f0d-32fe-434f-a517-1c2c7053bd12" />
 *Clean and simple login interface*
 
 ### Real-Time Chat Interface
-![Chat Interface](screenshots/chatInterface1.png)
+<img width="1917" height="1035" alt="image" src="https://github.com/user-attachments/assets/b98e87b8-8345-475e-97f7-66c272ddb45c" />
 *Main chat window with conversation history*
-
-![Live Messaging](screenshots/chatInterface2.png)
+<img width="1918" height="1022" alt="image" src="https://github.com/user-attachments/assets/3afbb85d-ae5c-4f12-a184-fe3eb742a115" />
 *Real-time message exchange demonstration*
 
 ### User Settings & Profile
-![Settings Page](screenshots/settings.png)
+<img width="1918" height="1022" alt="image" src="https://github.com/user-attachments/assets/c9651ad9-e4a7-4bdb-ac78-d24d32c5a182" />
+
 *Customizable user settings and preferences*
 
-![Profile Management](screenshots/profile.png)
+<img width="1903" height="1036" alt="image" src="https://github.com/user-attachments/assets/8970837f-e961-4704-bca8-bde4247b0177" />
 *Profile customization with avatar upload*
 
 
-## Project Structure
+📂 Project Structure
 ```
 BuddyBase/
 ├── Backend/
@@ -75,7 +78,7 @@ BuddyBase/
     └── package.json
 ```
 
-## Getting Started
+🛠️ Getting Started
 
 ### Prerequisites
 - Node.js (v16 or higher)
@@ -127,7 +130,7 @@ VITE_SOCKET_URL=http://localhost:5000
 npm run dev
 ```
 
-## Security Features
+🔒 Security Features
 
 ### Message Encryption
 - All messages are encrypted using CryptoJS
@@ -145,22 +148,14 @@ npm run dev
 - POST `/api/auth/signup` - Register new user
 - POST `/api/auth/login` - User login
 - GET `/api/auth/logout` - User logout
+- PUT `/api/auth/update-profile` - User profile update
+- GET `/api/auth/check` - Check Authenticated or not
 
 ### Message Endpoints
-- GET `/api/messages/:chatId` - Get chat messages
-- POST `/api/messages` - Send new message
+- GET `/api/messages/users` - Get all users
+- GET `/api/messages/:id` - Get message by id
+- POST `/api/messages/send/:id` - Send message
 
-### User Endpoints
-- GET `/api/users` - Get all users
-- PUT `/api/users/profile` - Update profile
-
-## Contributing
-
-1. Fork the repository
-2. Create feature branch
-3. Commit changes
-4. Push to branch
-5. Open pull request
 
 ## License
 
