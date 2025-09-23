@@ -3,7 +3,7 @@
 BuddyBase is a secure real-time chat application with end-to-end message encryption.
 
 🚀 Live Demo
-Chat with BuddyBase Now!
+[Chat with BuddyBase Now!](https://buddybase.onrender.com)
 
 ✨ Key Features
 
